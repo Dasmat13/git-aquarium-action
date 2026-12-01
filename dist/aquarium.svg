@@ -621,8 +621,17 @@
         </g>
       
   
-        <polygon class="sea-fan" points="891.3461538461538,223 876.3461538461538,160 883.3461538461538,148 891.3461538461538,155 899.3461538461538,148 906.3461538461538,160" fill="#9b59b6" opacity="0.85" 
-          style="animation-delay:10.20s"/>
+        <g class="coral-plant" style="animation-delay:7.65s">
+          <!-- Main trunk -->
+          <line x1="891.3461538461538" y1="223" x2="891.3461538461538" y2="194.2" stroke="#2980b9" stroke-width="3" stroke-linecap="round"/>
+          <!-- Left branch -->
+          <path d="M 891.3461538461538,201.4 Q 879.3461538461538,187 881.3461538461538,165.4" fill="none" stroke="#2980b9" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- Right branch -->
+          <path d="M 891.3461538461538,194.2 Q 903.3461538461538,179.8 899.3461538461538,151" fill="none" stroke="#2980b9" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- Small sub-branches -->
+          <line x1="884.3461538461538" y1="179.8" x2="877.3461538461538" y2="172.6" stroke="#2980b9" stroke-width="2" stroke-linecap="round"/>
+          <line x1="897.3461538461538" y1="172.6" x2="903.3461538461538" y2="161.8" stroke="#2980b9" stroke-width="2" stroke-linecap="round"/>
+        </g>
       
 
   <!-- Swimming fishes -->
@@ -702,13 +711,13 @@
   <g>
     <rect x="8" y="8" width="220" height="22" rx="4" fill="rgba(0,0,0,0.5)"/>
     <text x="14" y="22" font-family="monospace" font-size="10" fill="#fff" font-weight="bold">
-      🪸 Dasmat13's Aquarium · 1138 commits
+      🪸 Dasmat13's Aquarium · 1148 commits
     </text>
   </g>
   <g>
     <rect x="772" y="8" width="120" height="22" rx="4" fill="rgba(0,0,0,0.5)"/>
     <text x="778" y="22" font-family="monospace" font-size="10" fill="#a2f0ff">
-      🐠 22 stars · 0d streak
+      🐠 22 stars · 5d streak
     </text>
   </g>
 
