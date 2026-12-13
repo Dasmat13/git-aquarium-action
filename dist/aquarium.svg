@@ -284,16 +284,16 @@
   
   
   
+        <path class="seaweed" d="M 60.57692307692307,223 Q 55.57692307692307,207 60.57692307692307,191 T 65.57692307692307,181" 
+          fill="none" stroke="#1abc9c" stroke-width="3.5" stroke-linecap="round" 
+          style="animation-delay:0.30s"/>
+      
   
-        <path class="seaweed" d="M 77.88461538461539,223 Q 72.88461538461539,207 77.88461538461539,191 T 82.88461538461539,181" 
-          fill="none" stroke="#f1c40f" stroke-width="3.5" stroke-linecap="round" 
+        <path class="seaweed" d="M 77.88461538461539,223 Q 72.88461538461539,202 77.88461538461539,181 T 82.88461538461539,171" 
+          fill="none" stroke="#2980b9" stroke-width="3.5" stroke-linecap="round" 
           style="animation-delay:0.40s"/>
       
   
-        <path class="seaweed" d="M 95.19230769230768,223 Q 90.19230769230768,202 95.19230769230768,181 T 100.19230769230768,171" 
-          fill="none" stroke="#e67e22" stroke-width="3.5" stroke-linecap="round" 
-          style="animation-delay:0.50s"/>
-      
   
   
   
@@ -302,47 +302,54 @@
   
   
   
-  
-        <g class="coral-plant" style="animation-delay:1.12s">
-          <circle cx="250.96153846153845" cy="217" r="7" fill="#f1c40f"/>
-          <circle cx="246.96153846153845" cy="209" r="5" fill="#f1c40f"/>
-          <circle cx="255.96153846153845" cy="205" r="4" fill="#f1c40f"/>
-          <circle cx="250.96153846153845" cy="198" r="3" fill="#f1c40f"/>
+        <g class="coral-plant" style="animation-delay:1.04s">
+          <circle cx="233.65384615384616" cy="217" r="7" fill="#1abc9c"/>
+          <circle cx="229.65384615384616" cy="209" r="5" fill="#1abc9c"/>
+          <circle cx="238.65384615384616" cy="205" r="4" fill="#1abc9c"/>
+          <circle cx="233.65384615384616" cy="198" r="3" fill="#1abc9c"/>
         </g>
       
   
-        <polygon class="sea-fan" points="268.2692307692307,223 253.26923076923072,164 260.2692307692307,152 268.2692307692307,159 276.2692307692307,152 283.2692307692307,164" fill="#e74c3c" opacity="0.85" 
-          style="animation-delay:3.00s"/>
+        <polygon class="sea-fan" points="250.96153846153845,223 235.96153846153845,164 242.96153846153845,152 250.96153846153845,159 258.96153846153845,152 265.96153846153845,164" fill="#e67e22" opacity="0.85" 
+          style="animation-delay:2.80s"/>
       
   
-        <path class="seaweed" d="M 285.57692307692304,223 Q 280.57692307692304,207 285.57692307692304,191 T 290.57692307692304,181" 
-          fill="none" stroke="#f1c40f" stroke-width="3.5" stroke-linecap="round" 
-          style="animation-delay:1.60s"/>
+        <path class="seaweed" d="M 268.2692307692307,223 Q 263.2692307692307,207 268.2692307692307,191 T 273.2692307692307,181" 
+          fill="none" stroke="#1abc9c" stroke-width="3.5" stroke-linecap="round" 
+          style="animation-delay:1.50s"/>
+      
+  
+        <g class="coral-plant" style="animation-delay:2.40s">
+          <!-- Main trunk -->
+          <line x1="285.57692307692304" y1="223" x2="285.57692307692304" y2="190.2" stroke="#2980b9" stroke-width="3" stroke-linecap="round"/>
+          <!-- Left branch -->
+          <path d="M 285.57692307692304,198.4 Q 273.57692307692304,182 275.57692307692304,157.39999999999998" fill="none" stroke="#2980b9" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- Right branch -->
+          <path d="M 285.57692307692304,190.2 Q 297.57692307692304,173.8 293.57692307692304,141" fill="none" stroke="#2980b9" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- Small sub-branches -->
+          <line x1="278.57692307692304" y1="173.8" x2="271.57692307692304" y2="165.6" stroke="#2980b9" stroke-width="2" stroke-linecap="round"/>
+          <line x1="291.57692307692304" y1="165.6" x2="297.57692307692304" y2="153.3" stroke="#2980b9" stroke-width="2" stroke-linecap="round"/>
+        </g>
       
   
         <g class="coral-plant" style="animation-delay:2.55s">
           <!-- Main trunk -->
-          <line x1="302.88461538461536" y1="223" x2="302.88461538461536" y2="190.2" stroke="#e67e22" stroke-width="3" stroke-linecap="round"/>
+          <line x1="302.88461538461536" y1="223" x2="302.88461538461536" y2="191.8" stroke="#f1c40f" stroke-width="3" stroke-linecap="round"/>
           <!-- Left branch -->
-          <path d="M 302.88461538461536,198.4 Q 290.88461538461536,182 292.88461538461536,157.39999999999998" fill="none" stroke="#e67e22" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 302.88461538461536,199.6 Q 290.88461538461536,184 292.88461538461536,160.6" fill="none" stroke="#f1c40f" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Right branch -->
-          <path d="M 302.88461538461536,190.2 Q 314.88461538461536,173.8 310.88461538461536,141" fill="none" stroke="#e67e22" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 302.88461538461536,191.8 Q 314.88461538461536,176.2 310.88461538461536,145" fill="none" stroke="#f1c40f" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Small sub-branches -->
-          <line x1="295.88461538461536" y1="173.8" x2="288.88461538461536" y2="165.6" stroke="#e67e22" stroke-width="2" stroke-linecap="round"/>
-          <line x1="308.88461538461536" y1="165.6" x2="314.88461538461536" y2="153.3" stroke="#e67e22" stroke-width="2" stroke-linecap="round"/>
+          <line x1="295.88461538461536" y1="176.2" x2="288.88461538461536" y2="168.4" stroke="#f1c40f" stroke-width="2" stroke-linecap="round"/>
+          <line x1="308.88461538461536" y1="168.4" x2="314.88461538461536" y2="156.7" stroke="#f1c40f" stroke-width="2" stroke-linecap="round"/>
         </g>
       
   
-        <g class="coral-plant" style="animation-delay:2.70s">
-          <!-- Main trunk -->
-          <line x1="320.1923076923077" y1="223" x2="320.1923076923077" y2="191.8" stroke="#2980b9" stroke-width="3" stroke-linecap="round"/>
-          <!-- Left branch -->
-          <path d="M 320.1923076923077,199.6 Q 308.1923076923077,184 310.1923076923077,160.6" fill="none" stroke="#2980b9" stroke-width="2.5" stroke-linecap="round"/>
-          <!-- Right branch -->
-          <path d="M 320.1923076923077,191.8 Q 332.1923076923077,176.2 328.1923076923077,145" fill="none" stroke="#2980b9" stroke-width="2.5" stroke-linecap="round"/>
-          <!-- Small sub-branches -->
-          <line x1="313.1923076923077" y1="176.2" x2="306.1923076923077" y2="168.4" stroke="#2980b9" stroke-width="2" stroke-linecap="round"/>
-          <line x1="326.1923076923077" y1="168.4" x2="332.1923076923077" y2="156.7" stroke="#2980b9" stroke-width="2" stroke-linecap="round"/>
+        <g class="coral-plant" style="animation-delay:1.44s">
+          <circle cx="320.1923076923077" cy="217" r="7" fill="#9b59b6"/>
+          <circle cx="316.1923076923077" cy="209" r="5" fill="#9b59b6"/>
+          <circle cx="325.1923076923077" cy="205" r="4" fill="#9b59b6"/>
+          <circle cx="320.1923076923077" cy="198" r="3" fill="#9b59b6"/>
         </g>
       
   
@@ -362,14 +369,14 @@
         </g>
       
   
-        <g class="coral-plant" style="animation-delay:1.68s">
-          <circle cx="372.1153846153846" cy="217" r="7" fill="#2980b9"/>
-          <circle cx="368.1153846153846" cy="209" r="5" fill="#2980b9"/>
-          <circle cx="377.1153846153846" cy="205" r="4" fill="#2980b9"/>
-          <circle cx="372.1153846153846" cy="198" r="3" fill="#2980b9"/>
+  
+        <g class="coral-plant" style="animation-delay:1.76s">
+          <circle cx="389.42307692307685" cy="217" r="7" fill="#e74c3c"/>
+          <circle cx="385.42307692307685" cy="209" r="5" fill="#e74c3c"/>
+          <circle cx="394.42307692307685" cy="205" r="4" fill="#e74c3c"/>
+          <circle cx="389.42307692307685" cy="198" r="3" fill="#e74c3c"/>
         </g>
       
-  
   
         <g class="coral-plant" style="animation-delay:1.84s">
           <circle cx="406.73076923076917" cy="217" r="7" fill="#9b59b6"/>
@@ -379,262 +386,268 @@
         </g>
       
   
-        <g class="coral-plant" style="animation-delay:1.92s">
-          <circle cx="424.0384615384615" cy="217" r="7" fill="#1abc9c"/>
-          <circle cx="420.0384615384615" cy="209" r="5" fill="#1abc9c"/>
-          <circle cx="429.0384615384615" cy="205" r="4" fill="#1abc9c"/>
-          <circle cx="424.0384615384615" cy="198" r="3" fill="#1abc9c"/>
-        </g>
-      
-  
-        <g class="coral-plant" style="animation-delay:3.75s">
+        <g class="coral-plant" style="animation-delay:3.60s">
           <!-- Main trunk -->
-          <line x1="441.3461538461538" y1="223" x2="441.3461538461538" y2="192.6" stroke="#2980b9" stroke-width="3" stroke-linecap="round"/>
+          <line x1="424.0384615384615" y1="223" x2="424.0384615384615" y2="192.6" stroke="#f1c40f" stroke-width="3" stroke-linecap="round"/>
           <!-- Left branch -->
-          <path d="M 441.3461538461538,200.2 Q 429.3461538461538,185 431.3461538461538,162.2" fill="none" stroke="#2980b9" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 424.0384615384615,200.2 Q 412.0384615384615,185 414.0384615384615,162.2" fill="none" stroke="#f1c40f" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Right branch -->
-          <path d="M 441.3461538461538,192.6 Q 453.3461538461538,177.4 449.3461538461538,147" fill="none" stroke="#2980b9" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 424.0384615384615,192.6 Q 436.0384615384615,177.4 432.0384615384615,147" fill="none" stroke="#f1c40f" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Small sub-branches -->
-          <line x1="434.3461538461538" y1="177.4" x2="427.3461538461538" y2="169.8" stroke="#2980b9" stroke-width="2" stroke-linecap="round"/>
-          <line x1="447.3461538461538" y1="169.8" x2="453.3461538461538" y2="158.4" stroke="#2980b9" stroke-width="2" stroke-linecap="round"/>
+          <line x1="417.0384615384615" y1="177.4" x2="410.0384615384615" y2="169.8" stroke="#f1c40f" stroke-width="2" stroke-linecap="round"/>
+          <line x1="430.0384615384615" y1="169.8" x2="436.0384615384615" y2="158.4" stroke="#f1c40f" stroke-width="2" stroke-linecap="round"/>
         </g>
       
   
-        <path class="seaweed" d="M 458.65384615384613,223 Q 453.65384615384613,207 458.65384615384613,191 T 463.65384615384613,181" 
-          fill="none" stroke="#9b59b6" stroke-width="3.5" stroke-linecap="round" 
-          style="animation-delay:2.60s"/>
+        <path class="seaweed" d="M 441.3461538461538,223 Q 436.3461538461538,207 441.3461538461538,191 T 446.3461538461538,181" 
+          fill="none" stroke="#e74c3c" stroke-width="3.5" stroke-linecap="round" 
+          style="animation-delay:2.50s"/>
       
   
-        <polygon class="sea-fan" points="475.9615384615384,223 460.9615384615384,160 467.9615384615384,148 475.9615384615384,155 483.9615384615384,148 490.9615384615384,160" fill="#9b59b6" opacity="0.85" 
-          style="animation-delay:5.40s"/>
+        <polygon class="sea-fan" points="458.65384615384613,223 443.65384615384613,160 450.65384615384613,148 458.65384615384613,155 466.65384615384613,148 473.65384615384613,160" fill="#e74c3c" opacity="0.85" 
+          style="animation-delay:5.20s"/>
+      
+  
+        <g class="coral-plant" style="animation-delay:4.05s">
+          <!-- Main trunk -->
+          <line x1="475.9615384615384" y1="223" x2="475.9615384615384" y2="191.8" stroke="#9b59b6" stroke-width="3" stroke-linecap="round"/>
+          <!-- Left branch -->
+          <path d="M 475.9615384615384,199.6 Q 463.9615384615384,184 465.9615384615384,160.6" fill="none" stroke="#9b59b6" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- Right branch -->
+          <path d="M 475.9615384615384,191.8 Q 487.9615384615384,176.2 483.9615384615384,145" fill="none" stroke="#9b59b6" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- Small sub-branches -->
+          <line x1="468.9615384615384" y1="176.2" x2="461.9615384615384" y2="168.4" stroke="#9b59b6" stroke-width="2" stroke-linecap="round"/>
+          <line x1="481.9615384615384" y1="168.4" x2="487.9615384615384" y2="156.7" stroke="#9b59b6" stroke-width="2" stroke-linecap="round"/>
+        </g>
       
   
         <g class="coral-plant" style="animation-delay:4.20s">
           <!-- Main trunk -->
-          <line x1="493.2692307692307" y1="223" x2="493.2692307692307" y2="191.8" stroke="#1abc9c" stroke-width="3" stroke-linecap="round"/>
+          <line x1="493.2692307692307" y1="223" x2="493.2692307692307" y2="173" stroke="#2980b9" stroke-width="3" stroke-linecap="round"/>
           <!-- Left branch -->
-          <path d="M 493.2692307692307,199.6 Q 481.2692307692307,184 483.2692307692307,160.6" fill="none" stroke="#1abc9c" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 493.2692307692307,185.5 Q 481.2692307692307,160.5 483.2692307692307,123" fill="none" stroke="#2980b9" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Right branch -->
-          <path d="M 493.2692307692307,191.8 Q 505.2692307692307,176.2 501.2692307692307,145" fill="none" stroke="#1abc9c" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 493.2692307692307,173 Q 505.2692307692307,148 501.2692307692307,98" fill="none" stroke="#2980b9" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Small sub-branches -->
-          <line x1="486.2692307692307" y1="176.2" x2="479.2692307692307" y2="168.4" stroke="#1abc9c" stroke-width="2" stroke-linecap="round"/>
-          <line x1="499.2692307692307" y1="168.4" x2="505.2692307692307" y2="156.7" stroke="#1abc9c" stroke-width="2" stroke-linecap="round"/>
+          <line x1="486.2692307692307" y1="148" x2="479.2692307692307" y2="135.5" stroke="#2980b9" stroke-width="2" stroke-linecap="round"/>
+          <line x1="499.2692307692307" y1="135.5" x2="505.2692307692307" y2="116.75" stroke="#2980b9" stroke-width="2" stroke-linecap="round"/>
         </g>
       
   
         <g class="coral-plant" style="animation-delay:4.35s">
           <!-- Main trunk -->
-          <line x1="510.57692307692304" y1="223" x2="510.57692307692304" y2="173" stroke="#e67e22" stroke-width="3" stroke-linecap="round"/>
+          <line x1="510.57692307692304" y1="223" x2="510.57692307692304" y2="178.6" stroke="#2980b9" stroke-width="3" stroke-linecap="round"/>
           <!-- Left branch -->
-          <path d="M 510.57692307692304,185.5 Q 498.57692307692304,160.5 500.57692307692304,123" fill="none" stroke="#e67e22" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 510.57692307692304,189.7 Q 498.57692307692304,167.5 500.57692307692304,134.2" fill="none" stroke="#2980b9" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Right branch -->
-          <path d="M 510.57692307692304,173 Q 522.5769230769231,148 518.5769230769231,98" fill="none" stroke="#e67e22" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 510.57692307692304,178.6 Q 522.5769230769231,156.4 518.5769230769231,112" fill="none" stroke="#2980b9" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Small sub-branches -->
-          <line x1="503.57692307692304" y1="148" x2="496.57692307692304" y2="135.5" stroke="#e67e22" stroke-width="2" stroke-linecap="round"/>
-          <line x1="516.5769230769231" y1="135.5" x2="522.5769230769231" y2="116.75" stroke="#e67e22" stroke-width="2" stroke-linecap="round"/>
+          <line x1="503.57692307692304" y1="156.4" x2="496.57692307692304" y2="145.3" stroke="#2980b9" stroke-width="2" stroke-linecap="round"/>
+          <line x1="516.5769230769231" y1="145.3" x2="522.5769230769231" y2="128.65" stroke="#2980b9" stroke-width="2" stroke-linecap="round"/>
         </g>
       
   
         <g class="coral-plant" style="animation-delay:4.50s">
           <!-- Main trunk -->
-          <line x1="527.8846153846154" y1="223" x2="527.8846153846154" y2="178.6" stroke="#e67e22" stroke-width="3" stroke-linecap="round"/>
+          <line x1="527.8846153846154" y1="223" x2="527.8846153846154" y2="183" stroke="#2980b9" stroke-width="3" stroke-linecap="round"/>
           <!-- Left branch -->
-          <path d="M 527.8846153846154,189.7 Q 515.8846153846154,167.5 517.8846153846154,134.2" fill="none" stroke="#e67e22" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 527.8846153846154,193 Q 515.8846153846154,173 517.8846153846154,143" fill="none" stroke="#2980b9" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Right branch -->
-          <path d="M 527.8846153846154,178.6 Q 539.8846153846154,156.4 535.8846153846154,112" fill="none" stroke="#e67e22" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 527.8846153846154,183 Q 539.8846153846154,163 535.8846153846154,123" fill="none" stroke="#2980b9" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Small sub-branches -->
-          <line x1="520.8846153846154" y1="156.4" x2="513.8846153846154" y2="145.3" stroke="#e67e22" stroke-width="2" stroke-linecap="round"/>
-          <line x1="533.8846153846154" y1="145.3" x2="539.8846153846154" y2="128.65" stroke="#e67e22" stroke-width="2" stroke-linecap="round"/>
+          <line x1="520.8846153846154" y1="163" x2="513.8846153846154" y2="153" stroke="#2980b9" stroke-width="2" stroke-linecap="round"/>
+          <line x1="533.8846153846154" y1="153" x2="539.8846153846154" y2="138" stroke="#2980b9" stroke-width="2" stroke-linecap="round"/>
         </g>
       
   
         <g class="coral-plant" style="animation-delay:4.65s">
           <!-- Main trunk -->
-          <line x1="545.1923076923077" y1="223" x2="545.1923076923077" y2="183" stroke="#e67e22" stroke-width="3" stroke-linecap="round"/>
+          <line x1="545.1923076923077" y1="223" x2="545.1923076923077" y2="190.2" stroke="#9b59b6" stroke-width="3" stroke-linecap="round"/>
           <!-- Left branch -->
-          <path d="M 545.1923076923077,193 Q 533.1923076923077,173 535.1923076923077,143" fill="none" stroke="#e67e22" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 545.1923076923077,198.4 Q 533.1923076923077,182 535.1923076923077,157.39999999999998" fill="none" stroke="#9b59b6" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Right branch -->
-          <path d="M 545.1923076923077,183 Q 557.1923076923077,163 553.1923076923077,123" fill="none" stroke="#e67e22" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 545.1923076923077,190.2 Q 557.1923076923077,173.8 553.1923076923077,141" fill="none" stroke="#9b59b6" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Small sub-branches -->
-          <line x1="538.1923076923077" y1="163" x2="531.1923076923077" y2="153" stroke="#e67e22" stroke-width="2" stroke-linecap="round"/>
-          <line x1="551.1923076923077" y1="153" x2="557.1923076923077" y2="138" stroke="#e67e22" stroke-width="2" stroke-linecap="round"/>
+          <line x1="538.1923076923077" y1="173.8" x2="531.1923076923077" y2="165.6" stroke="#9b59b6" stroke-width="2" stroke-linecap="round"/>
+          <line x1="551.1923076923077" y1="165.6" x2="557.1923076923077" y2="153.3" stroke="#9b59b6" stroke-width="2" stroke-linecap="round"/>
         </g>
       
   
         <g class="coral-plant" style="animation-delay:4.80s">
           <!-- Main trunk -->
-          <line x1="562.5" y1="223" x2="562.5" y2="190.2" stroke="#1abc9c" stroke-width="3" stroke-linecap="round"/>
+          <line x1="562.5" y1="223" x2="562.5" y2="189.8" stroke="#f1c40f" stroke-width="3" stroke-linecap="round"/>
           <!-- Left branch -->
-          <path d="M 562.5,198.4 Q 550.5,182 552.5,157.39999999999998" fill="none" stroke="#1abc9c" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 562.5,198.1 Q 550.5,181.5 552.5,156.6" fill="none" stroke="#f1c40f" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Right branch -->
-          <path d="M 562.5,190.2 Q 574.5,173.8 570.5,141" fill="none" stroke="#1abc9c" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 562.5,189.8 Q 574.5,173.2 570.5,140" fill="none" stroke="#f1c40f" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Small sub-branches -->
-          <line x1="555.5" y1="173.8" x2="548.5" y2="165.6" stroke="#1abc9c" stroke-width="2" stroke-linecap="round"/>
-          <line x1="568.5" y1="165.6" x2="574.5" y2="153.3" stroke="#1abc9c" stroke-width="2" stroke-linecap="round"/>
+          <line x1="555.5" y1="173.2" x2="548.5" y2="164.9" stroke="#f1c40f" stroke-width="2" stroke-linecap="round"/>
+          <line x1="568.5" y1="164.9" x2="574.5" y2="152.45" stroke="#f1c40f" stroke-width="2" stroke-linecap="round"/>
         </g>
       
   
         <g class="coral-plant" style="animation-delay:4.95s">
           <!-- Main trunk -->
-          <line x1="579.8076923076923" y1="223" x2="579.8076923076923" y2="189.8" stroke="#2980b9" stroke-width="3" stroke-linecap="round"/>
+          <line x1="579.8076923076923" y1="223" x2="579.8076923076923" y2="182.2" stroke="#2980b9" stroke-width="3" stroke-linecap="round"/>
           <!-- Left branch -->
-          <path d="M 579.8076923076923,198.1 Q 567.8076923076923,181.5 569.8076923076923,156.6" fill="none" stroke="#2980b9" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 579.8076923076923,192.4 Q 567.8076923076923,172 569.8076923076923,141.39999999999998" fill="none" stroke="#2980b9" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Right branch -->
-          <path d="M 579.8076923076923,189.8 Q 591.8076923076923,173.2 587.8076923076923,140" fill="none" stroke="#2980b9" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 579.8076923076923,182.2 Q 591.8076923076923,161.8 587.8076923076923,121" fill="none" stroke="#2980b9" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Small sub-branches -->
-          <line x1="572.8076923076923" y1="173.2" x2="565.8076923076923" y2="164.9" stroke="#2980b9" stroke-width="2" stroke-linecap="round"/>
-          <line x1="585.8076923076923" y1="164.9" x2="591.8076923076923" y2="152.45" stroke="#2980b9" stroke-width="2" stroke-linecap="round"/>
+          <line x1="572.8076923076923" y1="161.8" x2="565.8076923076923" y2="151.60000000000002" stroke="#2980b9" stroke-width="2" stroke-linecap="round"/>
+          <line x1="585.8076923076923" y1="151.60000000000002" x2="591.8076923076923" y2="136.3" stroke="#2980b9" stroke-width="2" stroke-linecap="round"/>
         </g>
       
   
         <g class="coral-plant" style="animation-delay:5.10s">
           <!-- Main trunk -->
-          <line x1="597.1153846153846" y1="223" x2="597.1153846153846" y2="182.2" stroke="#e67e22" stroke-width="3" stroke-linecap="round"/>
+          <line x1="597.1153846153846" y1="223" x2="597.1153846153846" y2="186.6" stroke="#e67e22" stroke-width="3" stroke-linecap="round"/>
           <!-- Left branch -->
-          <path d="M 597.1153846153846,192.4 Q 585.1153846153846,172 587.1153846153846,141.39999999999998" fill="none" stroke="#e67e22" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 597.1153846153846,195.7 Q 585.1153846153846,177.5 587.1153846153846,150.2" fill="none" stroke="#e67e22" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Right branch -->
-          <path d="M 597.1153846153846,182.2 Q 609.1153846153846,161.8 605.1153846153846,121" fill="none" stroke="#e67e22" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 597.1153846153846,186.6 Q 609.1153846153846,168.4 605.1153846153846,132" fill="none" stroke="#e67e22" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Small sub-branches -->
-          <line x1="590.1153846153846" y1="161.8" x2="583.1153846153846" y2="151.60000000000002" stroke="#e67e22" stroke-width="2" stroke-linecap="round"/>
-          <line x1="603.1153846153846" y1="151.60000000000002" x2="609.1153846153846" y2="136.3" stroke="#e67e22" stroke-width="2" stroke-linecap="round"/>
+          <line x1="590.1153846153846" y1="168.4" x2="583.1153846153846" y2="159.3" stroke="#e67e22" stroke-width="2" stroke-linecap="round"/>
+          <line x1="603.1153846153846" y1="159.3" x2="609.1153846153846" y2="145.65" stroke="#e67e22" stroke-width="2" stroke-linecap="round"/>
         </g>
       
   
         <g class="coral-plant" style="animation-delay:5.25s">
           <!-- Main trunk -->
-          <line x1="614.4230769230769" y1="223" x2="614.4230769230769" y2="186.6" stroke="#e74c3c" stroke-width="3" stroke-linecap="round"/>
+          <line x1="614.4230769230769" y1="223" x2="614.4230769230769" y2="191.8" stroke="#f1c40f" stroke-width="3" stroke-linecap="round"/>
           <!-- Left branch -->
-          <path d="M 614.4230769230769,195.7 Q 602.4230769230769,177.5 604.4230769230769,150.2" fill="none" stroke="#e74c3c" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 614.4230769230769,199.6 Q 602.4230769230769,184 604.4230769230769,160.6" fill="none" stroke="#f1c40f" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Right branch -->
-          <path d="M 614.4230769230769,186.6 Q 626.4230769230769,168.4 622.4230769230769,132" fill="none" stroke="#e74c3c" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 614.4230769230769,191.8 Q 626.4230769230769,176.2 622.4230769230769,145" fill="none" stroke="#f1c40f" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Small sub-branches -->
-          <line x1="607.4230769230769" y1="168.4" x2="600.4230769230769" y2="159.3" stroke="#e74c3c" stroke-width="2" stroke-linecap="round"/>
-          <line x1="620.4230769230769" y1="159.3" x2="626.4230769230769" y2="145.65" stroke="#e74c3c" stroke-width="2" stroke-linecap="round"/>
+          <line x1="607.4230769230769" y1="176.2" x2="600.4230769230769" y2="168.4" stroke="#f1c40f" stroke-width="2" stroke-linecap="round"/>
+          <line x1="620.4230769230769" y1="168.4" x2="626.4230769230769" y2="156.7" stroke="#f1c40f" stroke-width="2" stroke-linecap="round"/>
         </g>
       
   
-        <g class="coral-plant" style="animation-delay:5.40s">
-          <!-- Main trunk -->
-          <line x1="631.7307692307693" y1="223" x2="631.7307692307693" y2="191.8" stroke="#2980b9" stroke-width="3" stroke-linecap="round"/>
-          <!-- Left branch -->
-          <path d="M 631.7307692307693,199.6 Q 619.7307692307693,184 621.7307692307693,160.6" fill="none" stroke="#2980b9" stroke-width="2.5" stroke-linecap="round"/>
-          <!-- Right branch -->
-          <path d="M 631.7307692307693,191.8 Q 643.7307692307693,176.2 639.7307692307693,145" fill="none" stroke="#2980b9" stroke-width="2.5" stroke-linecap="round"/>
-          <!-- Small sub-branches -->
-          <line x1="624.7307692307693" y1="176.2" x2="617.7307692307693" y2="168.4" stroke="#2980b9" stroke-width="2" stroke-linecap="round"/>
-          <line x1="637.7307692307693" y1="168.4" x2="643.7307692307693" y2="156.7" stroke="#2980b9" stroke-width="2" stroke-linecap="round"/>
+        <path class="seaweed" d="M 631.7307692307693,223 Q 626.7307692307693,207 631.7307692307693,191 T 636.7307692307693,181" 
+          fill="none" stroke="#e67e22" stroke-width="3.5" stroke-linecap="round" 
+          style="animation-delay:3.60s"/>
+      
+  
+        <polygon class="sea-fan" points="649.0384615384615,223 634.0384615384615,157 641.0384615384615,145 649.0384615384615,152 657.0384615384615,145 664.0384615384615,157" fill="#e74c3c" opacity="0.85" 
+          style="animation-delay:7.40s"/>
+      
+  
+        <g class="coral-plant" style="animation-delay:3.04s">
+          <circle cx="666.3461538461538" cy="217" r="7" fill="#2980b9"/>
+          <circle cx="662.3461538461538" cy="209" r="5" fill="#2980b9"/>
+          <circle cx="671.3461538461538" cy="205" r="4" fill="#2980b9"/>
+          <circle cx="666.3461538461538" cy="198" r="3" fill="#2980b9"/>
         </g>
       
   
-        <path class="seaweed" d="M 649.0384615384615,223 Q 644.0384615384615,207 649.0384615384615,191 T 654.0384615384615,181" 
-          fill="none" stroke="#e74c3c" stroke-width="3.5" stroke-linecap="round" 
-          style="animation-delay:3.70s"/>
+        <polygon class="sea-fan" points="683.6538461538462,223 668.6538461538462,160 675.6538461538462,148 683.6538461538462,155 691.6538461538462,148 698.6538461538462,160" fill="#9b59b6" opacity="0.85" 
+          style="animation-delay:7.80s"/>
       
   
-        <polygon class="sea-fan" points="666.3461538461538,223 651.3461538461538,157 658.3461538461538,145 666.3461538461538,152 674.3461538461538,145 681.3461538461538,157" fill="#9b59b6" opacity="0.85" 
-          style="animation-delay:7.60s"/>
-      
-  
-        <g class="coral-plant" style="animation-delay:3.12s">
-          <circle cx="683.6538461538462" cy="217" r="7" fill="#e67e22"/>
-          <circle cx="679.6538461538462" cy="209" r="5" fill="#e67e22"/>
-          <circle cx="688.6538461538462" cy="205" r="4" fill="#e67e22"/>
-          <circle cx="683.6538461538462" cy="198" r="3" fill="#e67e22"/>
-        </g>
-      
-  
-        <polygon class="sea-fan" points="700.9615384615385,223 685.9615384615385,160 692.9615384615385,148 700.9615384615385,155 708.9615384615385,148 715.9615384615385,160" fill="#1abc9c" opacity="0.85" 
+        <polygon class="sea-fan" points="700.9615384615385,223 685.9615384615385,157 692.9615384615385,145 700.9615384615385,152 708.9615384615385,145 715.9615384615385,157" fill="#f1c40f" opacity="0.85" 
           style="animation-delay:8.00s"/>
       
   
-        <polygon class="sea-fan" points="718.2692307692307,223 703.2692307692307,157 710.2692307692307,145 718.2692307692307,152 726.2692307692307,145 733.2692307692307,157" fill="#2980b9" opacity="0.85" 
-          style="animation-delay:8.20s"/>
-      
-  
-        <g class="coral-plant" style="animation-delay:6.30s">
+        <g class="coral-plant" style="animation-delay:6.15s">
           <!-- Main trunk -->
-          <line x1="735.5769230769231" y1="223" x2="735.5769230769231" y2="191.8" stroke="#2980b9" stroke-width="3" stroke-linecap="round"/>
+          <line x1="718.2692307692307" y1="223" x2="718.2692307692307" y2="191.8" stroke="#f1c40f" stroke-width="3" stroke-linecap="round"/>
           <!-- Left branch -->
-          <path d="M 735.5769230769231,199.6 Q 723.5769230769231,184 725.5769230769231,160.6" fill="none" stroke="#2980b9" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 718.2692307692307,199.6 Q 706.2692307692307,184 708.2692307692307,160.6" fill="none" stroke="#f1c40f" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Right branch -->
-          <path d="M 735.5769230769231,191.8 Q 747.5769230769231,176.2 743.5769230769231,145" fill="none" stroke="#2980b9" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 718.2692307692307,191.8 Q 730.2692307692307,176.2 726.2692307692307,145" fill="none" stroke="#f1c40f" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Small sub-branches -->
-          <line x1="728.5769230769231" y1="176.2" x2="721.5769230769231" y2="168.4" stroke="#2980b9" stroke-width="2" stroke-linecap="round"/>
-          <line x1="741.5769230769231" y1="168.4" x2="747.5769230769231" y2="156.7" stroke="#2980b9" stroke-width="2" stroke-linecap="round"/>
+          <line x1="711.2692307692307" y1="176.2" x2="704.2692307692307" y2="168.4" stroke="#f1c40f" stroke-width="2" stroke-linecap="round"/>
+          <line x1="724.2692307692307" y1="168.4" x2="730.2692307692307" y2="156.7" stroke="#f1c40f" stroke-width="2" stroke-linecap="round"/>
         </g>
       
   
-        <polygon class="sea-fan" points="752.8846153846154,223 737.8846153846154,164 744.8846153846154,152 752.8846153846154,159 760.8846153846154,152 767.8846153846154,164" fill="#2980b9" opacity="0.85" 
+        <polygon class="sea-fan" points="735.5769230769231,223 720.5769230769231,164 727.5769230769231,152 735.5769230769231,159 743.5769230769231,152 750.5769230769231,164" fill="#f1c40f" opacity="0.85" 
+          style="animation-delay:8.40s"/>
+      
+  
+        <polygon class="sea-fan" points="752.8846153846154,223 737.8846153846154,154 744.8846153846154,142 752.8846153846154,149 760.8846153846154,142 767.8846153846154,154" fill="#9b59b6" opacity="0.85" 
           style="animation-delay:8.60s"/>
       
   
-        <polygon class="sea-fan" points="770.1923076923076,223 755.1923076923076,154 762.1923076923076,142 770.1923076923076,149 778.1923076923076,142 785.1923076923076,154" fill="#1abc9c" opacity="0.85" 
-          style="animation-delay:8.80s"/>
+        <g class="coral-plant" style="animation-delay:6.60s">
+          <!-- Main trunk -->
+          <line x1="770.1923076923076" y1="223" x2="770.1923076923076" y2="192.6" stroke="#e67e22" stroke-width="3" stroke-linecap="round"/>
+          <!-- Left branch -->
+          <path d="M 770.1923076923076,200.2 Q 758.1923076923076,185 760.1923076923076,162.2" fill="none" stroke="#e67e22" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- Right branch -->
+          <path d="M 770.1923076923076,192.6 Q 782.1923076923076,177.4 778.1923076923076,147" fill="none" stroke="#e67e22" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- Small sub-branches -->
+          <line x1="763.1923076923076" y1="177.4" x2="756.1923076923076" y2="169.8" stroke="#e67e22" stroke-width="2" stroke-linecap="round"/>
+          <line x1="776.1923076923076" y1="169.8" x2="782.1923076923076" y2="158.4" stroke="#e67e22" stroke-width="2" stroke-linecap="round"/>
+        </g>
       
   
         <g class="coral-plant" style="animation-delay:6.75s">
           <!-- Main trunk -->
-          <line x1="787.5" y1="223" x2="787.5" y2="192.6" stroke="#e74c3c" stroke-width="3" stroke-linecap="round"/>
+          <line x1="787.5" y1="223" x2="787.5" y2="191" stroke="#1abc9c" stroke-width="3" stroke-linecap="round"/>
           <!-- Left branch -->
-          <path d="M 787.5,200.2 Q 775.5,185 777.5,162.2" fill="none" stroke="#e74c3c" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 787.5,199 Q 775.5,183 777.5,159" fill="none" stroke="#1abc9c" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Right branch -->
-          <path d="M 787.5,192.6 Q 799.5,177.4 795.5,147" fill="none" stroke="#e74c3c" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 787.5,191 Q 799.5,175 795.5,143" fill="none" stroke="#1abc9c" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Small sub-branches -->
-          <line x1="780.5" y1="177.4" x2="773.5" y2="169.8" stroke="#e74c3c" stroke-width="2" stroke-linecap="round"/>
-          <line x1="793.5" y1="169.8" x2="799.5" y2="158.4" stroke="#e74c3c" stroke-width="2" stroke-linecap="round"/>
+          <line x1="780.5" y1="175" x2="773.5" y2="167" stroke="#1abc9c" stroke-width="2" stroke-linecap="round"/>
+          <line x1="793.5" y1="167" x2="799.5" y2="155" stroke="#1abc9c" stroke-width="2" stroke-linecap="round"/>
         </g>
       
   
-        <g class="coral-plant" style="animation-delay:6.90s">
+        <polygon class="sea-fan" points="804.8076923076923,223 789.8076923076923,160 796.8076923076923,148 804.8076923076923,155 812.8076923076923,148 819.8076923076923,160" fill="#1abc9c" opacity="0.85" 
+          style="animation-delay:9.20s"/>
+      
+  
+        <path class="seaweed" d="M 822.1153846153846,223 Q 817.1153846153846,207 822.1153846153846,191 T 827.1153846153846,181" 
+          fill="none" stroke="#2980b9" stroke-width="3.5" stroke-linecap="round" 
+          style="animation-delay:4.70s"/>
+      
+  
+        <g class="coral-plant" style="animation-delay:7.20s">
           <!-- Main trunk -->
-          <line x1="804.8076923076923" y1="223" x2="804.8076923076923" y2="191" stroke="#f1c40f" stroke-width="3" stroke-linecap="round"/>
+          <line x1="839.4230769230769" y1="223" x2="839.4230769230769" y2="189" stroke="#1abc9c" stroke-width="3" stroke-linecap="round"/>
           <!-- Left branch -->
-          <path d="M 804.8076923076923,199 Q 792.8076923076923,183 794.8076923076923,159" fill="none" stroke="#f1c40f" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 839.4230769230769,197.5 Q 827.4230769230769,180.5 829.4230769230769,155" fill="none" stroke="#1abc9c" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Right branch -->
-          <path d="M 804.8076923076923,191 Q 816.8076923076923,175 812.8076923076923,143" fill="none" stroke="#f1c40f" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 839.4230769230769,189 Q 851.4230769230769,172 847.4230769230769,138" fill="none" stroke="#1abc9c" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Small sub-branches -->
-          <line x1="797.8076923076923" y1="175" x2="790.8076923076923" y2="167" stroke="#f1c40f" stroke-width="2" stroke-linecap="round"/>
-          <line x1="810.8076923076923" y1="167" x2="816.8076923076923" y2="155" stroke="#f1c40f" stroke-width="2" stroke-linecap="round"/>
+          <line x1="832.4230769230769" y1="172" x2="825.4230769230769" y2="163.5" stroke="#1abc9c" stroke-width="2" stroke-linecap="round"/>
+          <line x1="845.4230769230769" y1="163.5" x2="851.4230769230769" y2="150.75" stroke="#1abc9c" stroke-width="2" stroke-linecap="round"/>
         </g>
-      
-  
-        <polygon class="sea-fan" points="822.1153846153846,223 807.1153846153846,160 814.1153846153846,148 822.1153846153846,155 830.1153846153846,148 837.1153846153846,160" fill="#f1c40f" opacity="0.85" 
-          style="animation-delay:9.40s"/>
-      
-  
-        <path class="seaweed" d="M 839.4230769230769,223 Q 834.4230769230769,207 839.4230769230769,191 T 844.4230769230769,181" 
-          fill="none" stroke="#e67e22" stroke-width="3.5" stroke-linecap="round" 
-          style="animation-delay:4.80s"/>
       
   
         <g class="coral-plant" style="animation-delay:7.35s">
           <!-- Main trunk -->
-          <line x1="856.7307692307692" y1="223" x2="856.7307692307692" y2="189" stroke="#f1c40f" stroke-width="3" stroke-linecap="round"/>
+          <line x1="856.7307692307692" y1="223" x2="856.7307692307692" y2="194.2" stroke="#1abc9c" stroke-width="3" stroke-linecap="round"/>
           <!-- Left branch -->
-          <path d="M 856.7307692307692,197.5 Q 844.7307692307692,180.5 846.7307692307692,155" fill="none" stroke="#f1c40f" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 856.7307692307692,201.4 Q 844.7307692307692,187 846.7307692307692,165.4" fill="none" stroke="#1abc9c" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Right branch -->
-          <path d="M 856.7307692307692,189 Q 868.7307692307692,172 864.7307692307692,138" fill="none" stroke="#f1c40f" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 856.7307692307692,194.2 Q 868.7307692307692,179.8 864.7307692307692,151" fill="none" stroke="#1abc9c" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Small sub-branches -->
-          <line x1="849.7307692307692" y1="172" x2="842.7307692307692" y2="163.5" stroke="#f1c40f" stroke-width="2" stroke-linecap="round"/>
-          <line x1="862.7307692307692" y1="163.5" x2="868.7307692307692" y2="150.75" stroke="#f1c40f" stroke-width="2" stroke-linecap="round"/>
+          <line x1="849.7307692307692" y1="179.8" x2="842.7307692307692" y2="172.6" stroke="#1abc9c" stroke-width="2" stroke-linecap="round"/>
+          <line x1="862.7307692307692" y1="172.6" x2="868.7307692307692" y2="161.8" stroke="#1abc9c" stroke-width="2" stroke-linecap="round"/>
         </g>
       
   
         <g class="coral-plant" style="animation-delay:7.50s">
           <!-- Main trunk -->
-          <line x1="874.0384615384615" y1="223" x2="874.0384615384615" y2="194.2" stroke="#f1c40f" stroke-width="3" stroke-linecap="round"/>
+          <line x1="874.0384615384615" y1="223" x2="874.0384615384615" y2="192.6" stroke="#e67e22" stroke-width="3" stroke-linecap="round"/>
           <!-- Left branch -->
-          <path d="M 874.0384615384615,201.4 Q 862.0384615384615,187 864.0384615384615,165.4" fill="none" stroke="#f1c40f" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 874.0384615384615,200.2 Q 862.0384615384615,185 864.0384615384615,162.2" fill="none" stroke="#e67e22" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Right branch -->
-          <path d="M 874.0384615384615,194.2 Q 886.0384615384615,179.8 882.0384615384615,151" fill="none" stroke="#f1c40f" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 874.0384615384615,192.6 Q 886.0384615384615,177.4 882.0384615384615,147" fill="none" stroke="#e67e22" stroke-width="2.5" stroke-linecap="round"/>
           <!-- Small sub-branches -->
-          <line x1="867.0384615384615" y1="179.8" x2="860.0384615384615" y2="172.6" stroke="#f1c40f" stroke-width="2" stroke-linecap="round"/>
-          <line x1="880.0384615384615" y1="172.6" x2="886.0384615384615" y2="161.8" stroke="#f1c40f" stroke-width="2" stroke-linecap="round"/>
+          <line x1="867.0384615384615" y1="177.4" x2="860.0384615384615" y2="169.8" stroke="#e67e22" stroke-width="2" stroke-linecap="round"/>
+          <line x1="880.0384615384615" y1="169.8" x2="886.0384615384615" y2="158.4" stroke="#e67e22" stroke-width="2" stroke-linecap="round"/>
         </g>
       
   
-        <polygon class="sea-fan" points="891.3461538461538,223 876.3461538461538,154 883.3461538461538,142 891.3461538461538,149 899.3461538461538,142 906.3461538461538,154" fill="#f1c40f" opacity="0.85" 
-          style="animation-delay:10.20s"/>
+        <path class="seaweed" d="M 891.3461538461538,223 Q 886.3461538461538,202 891.3461538461538,181 T 896.3461538461538,171" 
+          fill="none" stroke="#f1c40f" stroke-width="3.5" stroke-linecap="round" 
+          style="animation-delay:5.10s"/>
       
 
   <!-- Swimming fishes -->
@@ -714,13 +727,13 @@
   <g>
     <rect x="8" y="8" width="220" height="22" rx="4" fill="rgba(0,0,0,0.5)"/>
     <text x="14" y="22" font-family="monospace" font-size="10" fill="#fff" font-weight="bold">
-      🪸 Dasmat13's Aquarium · 1183 commits
+      🪸 Dasmat13's Aquarium · 1192 commits
     </text>
   </g>
   <g>
     <rect x="772" y="8" width="120" height="22" rx="4" fill="rgba(0,0,0,0.5)"/>
     <text x="778" y="22" font-family="monospace" font-size="10" fill="#a2f0ff">
-      🐠 24 stars · 6d streak
+      🐠 24 stars · 7d streak
     </text>
   </g>
 
